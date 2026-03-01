@@ -1,0 +1,110 @@
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+
+local Window = Rayfield:CreateWindow({
+    Name = "void hub v2.4",
+    LoadingTitle = "Memuat...",
+    LoadingSubtitle = "•••• •- - -- •••• •- - --",
+    ConfigurationSaving = {
+        Enabled = true,
+        FolderName = "ContohFolder",
+        FileName = "ContohFile"
+    },
+    KeySystem = true,
+    KeySettings = {
+        Title = "Untitled",
+        Subtitle = "Key System",
+        Note = "key in description my yt channel",
+        FileName = "key",
+        SaveKey = true,
+        GrabKeyFromSite = false,
+        Key = {"voidhubkey"}
+    }
+})
+
+-- Tab Info
+local InfoTab = Window:CreateTab("Info", 4483362458)
+InfoTab:CreateLabel("wellcome to void hub v2.4")
+InfoTab:CreateLabel("game support game viral")
+InfoTab:CreateLabel("game support:garden horizons, escape tsunami for brainrot,dan game viral lainnya")
+InfoTab:CreateLabel("playing in private server")
+InfoTab:CreateLabel("by rana_GZ77 • ZREFisch • RAYFIELD")
+
+-- Tab Script
+local ScriptTab = Window:CreateTab("Script", 4483362458)
+
+local scripts = {
+    {name = "Speed Hub X", url = "https://raw.githubusercontent.com/AhmadV99/Speed-Hub-X/main/Speed%20Hub%20X.lua", status = "Key System"},
+    {name = "Chiyo Hub", url = "https://raw.githubusercontent.com/kaisenlmao/loader/refs/heads/main/chiyo.lua", status = "Key System"},
+    {name = "lightningware v2", url = "https://api.luarmor.net/files/v3/loaders/f3ed0bc1276c97a6404b78a360196d2d.lua", status = "Keyless for evade"},
+    {name = "Chloe x Hub", url = "https://raw.githubusercontent.com/MajestySkie/Chloe-X/main/Main/ChloeX", status = "Keyless for fish it"},
+    {name = "vinz Hub", url = "https://script.vinzhub.com/loader", status = "Keyless"},
+    {name = "ronix hub", url = "https://api.luarmor.net/files/v3/loaders/fda9babd071d6b536a745774b6bc681c.lua", status = "Key System"},
+    {name = "XVC Hub", url = "https://rayfield.xvchubontop.workers.dev/", status = "Keyless"},
+    {name = "dragonic hub", url = "https://raw.githubusercontent.com/Nyxarth910/Draconic-Hub-X/refs/heads/main/files/Evade/Overhaul.lua", status = "Key System for evade"},
+    {name = "Lunor", url = "https://lunor.dev/loader", status = "Key System"},
+    {name = "Lumin", url = "http://luminon.top/loader.lua", status = "Key System"},
+    {name = "solara Hub", url = "https://raw.githubusercontent.com/samuraa1/Solara-Hub/refs/heads/main/SH.lua", status = "Key System"},
+    {name = "Ghost Hub", url = "https://raw.githubusercontent.com/GhostPlayer352/Test4/main/GhostHub", status = "Key System"},
+    {name = "than Hub", url = "https://raw.githubusercontent.com/thantzy/thanhub/refs/heads/main/thanv1", status = "Key System"},
+    {name = "Solix Hub", url = "https://raw.githubusercontent.com/meobeo8/a/a/a", status = "Key System"},
+}
+
+for _, scriptData in ipairs(scripts) do
+    ScriptTab:CreateButton({
+        Name = scriptData.name .. " (" .. scriptData.status .. ")",
+        Callback = function()
+            loadstring(game:HttpGet(scriptData.url, true))()
+        end,
+    })
+end
+
+local adminscriptTab = Window:CreateTab("admin script", 4483362458)
+
+-- Tombol-tombol loadstring di bawah daftar script
+adminscriptTab:CreateButton({
+    Name = "Infinite Yield (Keyless)",
+    Callback = function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/EdgeIY/infiniteyield/master/source'))()
+    end,
+})
+
+adminscriptTab:CreateButton({
+    Name = "Nameless (Keyless)",
+    Callback = function()
+        loadstring(game:HttpGet("https://rawscripts.net/raw/Universal-Script-Nameless-admin-reworked-75477"))()
+    end,
+})
+
+adminscriptTab:CreateButton({
+    Name = "AK Admin (Key System)",
+    Callback = function()
+        loadstring(game:HttpGet("https://absent.wtf/AKADMIN.lua"))()
+    end,
+})
+
+adminscriptTab:CreateButton({
+    Name = "Cat Vape (Keyless)",
+    Callback = function()
+        loadstring(game:HttpGet('https://raw.githubusercontent.com/new-qwertyui/CatV5/main/init.lua'))()
+    end,
+})
+
+local myTab = Window:CreateTab("my script", 4483362458)
+
+myTab:CreateLabel("kalo click script nya ini rayfield akan ke ganti")
+
+myTab:CreateButton({
+    Name = "Saturns ring (Keyless)",
+    Callback = function()
+        loadstring(game:HttpGet("https://pastebin.com/raw/tBkEDQpm"))()
+    end,
+})
+
+local settingTab = Window:CreateTab("setting", 4483362458)
+
+settingTab:CreateButton({
+    Name = "Destroy UI",
+    Callback = function()
+        Rayfield:Destroy()
+    end
+})
